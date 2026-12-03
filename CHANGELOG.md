@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Configure daily Dependabot checks for npm and github-actions with grouped security updates.
+- Document private vulnerability reporting in SECURITY.md. No runtime, dependency constraints or release versions changed.
+
 ## 0.1.8 - 2026-11-27
 
 - Discard stale status after a failed live refresh instead of continuing to show green current status or a Live label.
